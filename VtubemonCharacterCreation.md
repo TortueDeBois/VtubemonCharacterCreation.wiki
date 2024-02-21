@@ -4,7 +4,7 @@
 
 Ce projet permet aux viewers de créer un personnage pour le projet Vtubemon de Okplonk.
 Il consiste en une page web où l'utilisateur peut choisir le physique de leur futur personnage.
-Une seed pourra pourra être copié pour un google doc pour valider le personnage dans le projet avec d'autre information.
+Une seed pourra être copié pour un google doc pour valider le personnage dans le projet avec d'autre information.
 Ceux qui souhaite le partager, un bouton permet de télécharger une image.
 
 ## Sources des assets du projets
